@@ -63,7 +63,7 @@ OpenHybrid brings serious strength logging, running and endurance work, and the 
 
 - **Strength training with explainable progression.** Fast set-by-set logging with previous values, suggested next loads, RIR/RPE, rest dock, warm-ups, supersets, per-side work, plate maths and equipment profiles. Progression is deterministic and inspectable — Double, Linear, Rep-first or Autoregulated — with RIR- and equipment-aware holds.
 - **Running and endurance.** Native Android GPS recording that keeps tracking with the screen off, live map and pace, pause/resume, splits, route history, best efforts and labelled race-time estimates. Manual runs and walks, plus local FIT activity import, sit beside your lifting.
-- **Plans, routines and a real exercise library.** 58 built-in programmes, a multi-week plan studio with independent weekly layouts and executable workout copies, and 5,718 searchable exercises with 300 complete written guides and original anatomy-led discovery.
+- **Plans, routines and a real exercise library.** 58 built-in programmes, a multi-week plan studio with independent weekly layouts and executable workout copies, and 5,718 searchable exercises with 185 complete written guides and original anatomy-led discovery.
 - **Hybrid load and recovery.** Resistance and cardio/conditioning load stay distinct, alongside external sport, sleep, resting heart rate, HRV and daily check-ins. Recovery shows readiness against your own baselines rather than a generic score.
 - **Progress that stays honest.** Records, estimated 1RM, volume trends, muscle maps, bodyweight, measurements and custom date ranges use only what you actually logged. Estimates are labelled as estimates; missing data is never filled in.
 - **Your data, portable.** Installable offline PWA, validated JSON/CSV/FIT portability, password-protected encrypted OHB backups, restore previews and optional encrypted backup to your own WebDAV/Nextcloud server from Android.
@@ -94,9 +94,25 @@ OpenHybrid is free software licensed under **AGPL-3.0-only**. The installable we
 - **Getting started and feature details:** [README](https://github.com/openhybrid-app/OpenHybrid#readme)
 - **Product direction, architecture, design system and roadmap:** [PRODUCT.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/PRODUCT.md) · [ARCHITECTURE.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/ARCHITECTURE.md) · [DESIGN_SYSTEM.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/DESIGN_SYSTEM.md) · [ROADMAP.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/ROADMAP.md)
 - **Contributing and conduct:** [Contributing guide](https://github.com/openhybrid-app/OpenHybrid/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/openhybrid-app/OpenHybrid/blob/main/CODE_OF_CONDUCT.md)
-- **Issues and feature requests:** [Open an issue](https://github.com/openhybrid-app/OpenHybrid/issues/new/choose)
+- **Issues and feature requests:** [Open an issue](https://github.com/openhybrid-app/OpenHybrid/issues/new/choose) (GitHub Discussions are not currently enabled)
 - **Security and privacy reports:** [Security policy](https://github.com/openhybrid-app/OpenHybrid/blob/main/SECURITY.md) · [Report a vulnerability privately](https://github.com/openhybrid-app/OpenHybrid/security/advisories/new)
 - **Licence and attributions:** [AGPL-3.0-only](https://github.com/openhybrid-app/OpenHybrid/blob/main/LICENSE) · [NOTICE.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/NOTICE.md)
+
+## Support and contact
+
+OpenHybrid is free, open source and independently developed. Support is completely optional and every feature remains available to everyone.
+
+- **General and project enquiries:** [contact@openhybrid.app](mailto:contact@openhybrid.app)
+- **User support:** [support@openhybrid.app](mailto:support@openhybrid.app)
+- **Bug reports and feature requests:** [GitHub Issues](https://github.com/openhybrid-app/OpenHybrid/issues/new/choose)
+- **Security vulnerabilities:** report privately to [security@openhybrid.app](mailto:security@openhybrid.app) or through [GitHub private vulnerability reporting](https://github.com/openhybrid-app/OpenHybrid/security/advisories/new). Never post exploit details, credentials or personal data publicly.
+- **Support channels guide:** [SUPPORT.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/SUPPORT.md)
+
+<p>
+  <a href="https://ko-fi.com/openhybrid"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/badges/ko-fi.svg" alt="Buy me a coffee for OpenHybrid on Ko-fi" width="236" height="44"></a>
+</p>
+
+Every contribution is appreciated. All features remain available to everyone; there are no supporter-only tiers, pop-ups, reminders or home-screen prompts, and the app embeds no payment widget, script or tracking pixel. Links open externally only when you choose them.
 
 <p align="center">
   <a href="https://openhybrid.app/"><strong>Open the web app →</strong></a>

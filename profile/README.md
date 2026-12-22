@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/badges/agpl.svg" alt="License: AGPL-3.0-only" height="26">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/badges/local-first.svg" alt="Local-first and offline" height="26">
+  <img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/badges/local-first-offline.svg" alt="Local-first and offline" height="26">
   &nbsp;
   <img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/badges/web-android.svg" alt="Web and Android 8+" height="26">
 </p>
@@ -82,13 +82,11 @@ OpenHybrid is free software licensed under **AGPL-3.0-only**. The installable we
 
 ### Platform availability
 
-| Surface | Status |
-| --- | --- |
-| **Web app / PWA** | **Available now** at [openhybrid.app](https://openhybrid.app/). The first visit needs a network connection; after that it works offline and updates on the next online launch. |
-| **Android 8.0+ app** | **Pre-release source; public distribution paused.** Native features are implemented in `android/`. No public APK/AAB download, GitHub Release or Play Store listing is available yet; physical-device and legal review and explicit maintainer approval remain required. |
-| **Android-native capabilities** | Background GPS recording, closed-app rest alerts, read-only Health Connect (steps, sleep, resting heart rate and HRV), native notifications, share sheet and scheduled encrypted WebDAV backup. |
-| **Optional Garmin integration** | Garmin Connect Personal API bridge exists only in the Android source and explicitly built Garmin-enabled builds. It is off by default, uses each user's own API key stored in Android Keystore, and is not in the web app. Not affiliated with or endorsed by Garmin; no Garmin watch app is released. |
-| **Not available** | Play Store release, public Android APK, iOS app, watch app, runtime AI coaching, accounts, cloud sync, exercise videos or photo animations. |
+- **Web app / PWA — available now.** Installable offline at [openhybrid.app](https://openhybrid.app/). The first visit needs a connection; after that it works offline and updates on the next online launch.
+- **Android 8.0+ app — pre-release source; public distribution paused.** Native features are implemented in `android/`; no public APK/AAB download, GitHub Release or Play Store listing is available yet. Physical-device and legal review plus explicit maintainer approval remain required.
+- **Android-native capabilities — in Android source/builds.** Background GPS recording, closed-app rest alerts, read-only Health Connect (steps, sleep, resting heart rate and HRV), native notifications, share sheet, document/folder backup access and scheduled encrypted WebDAV backup.
+- **Optional Garmin integration — experimental, Android source/Garmin-enabled builds only.** The Garmin Connect Personal API bridge is off by default (`-Popenhybrid.garminPersonal=true`), uses each user's own API key stored in Android Keystore, and is not in the web app. No Garmin watch app; not affiliated with or endorsed by Garmin.
+- **Not available:** Play Store release, public Android APK/AAB, iOS app, watch app, runtime AI coaching, accounts, cloud sync, exercise videos or photo animations.
 
 ## Documentation and community
 

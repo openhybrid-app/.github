@@ -21,14 +21,14 @@
 <p align="center">
   <a href="https://openhybrid.app/"><strong>Open the web app →</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.34.0"><strong>Download Android beta →</strong></a>
+  <a href="https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0"><strong>Download Android beta →</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/openhybrid-app/OpenHybrid"><strong>Explore the repository</strong></a>
   &nbsp;·&nbsp;
   <a href="#documentation-and-community"><strong>Docs &amp; community</strong></a>
 </p>
 
-> **Available now:** the installable offline web app at [openhybrid.app](https://openhybrid.app/) and the signed Android 8.0+ **0.34.0 Public Beta** APK on [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.34.0). There is no Play Store listing; physical-device and live integration acceptance continues post-release. See the [release notes](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.34.0) for installation, upgrade, backup advice and known beta limitations.
+> **Available now:** the installable offline web app at [openhybrid.app](https://openhybrid.app/) and the signed Android 8.0+ **0.35.0 Settings 4.0 Public Beta** APK on [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0). There is no Play Store listing; physical-device and live integration acceptance continues post-release. See the [release notes](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0) for installation, upgrade, backup advice and known beta limitations.
 
 ---
 
@@ -85,7 +85,7 @@ OpenHybrid is free software licensed under **AGPL-3.0-only**. The installable we
 ### Platform availability
 
 - **Web app / PWA — available now.** Installable offline at [openhybrid.app](https://openhybrid.app/). The first visit needs a connection; after that it works offline and updates on the next online launch. Manual runs, walks and local FIT import work on web; native background GPS recording is Android-only.
-- **Android 8.0+ app — public beta pre-release.** Download the signed Garmin-enabled `0.34.0` APK (`versionCode 1650`) from [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.34.0), with checksums and release notes. This is a pre-release beta, not a Play Store listing; source remains in `android/`. Physical Pixel 8 Pro acceptance and live Garmin/Health Connect checks are deferred to post-release testing and are not represented as complete.
+- **Android 8.0+ app — public beta pre-release.** Download the signed Garmin-enabled `0.35.0` Settings 4.0 APK (`versionCode 1651`) from [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0), with checksums and release notes. This is a pre-release beta, not a Play Store listing; source remains in `android/`. Physical Pixel 8 Pro acceptance and live Garmin/Health Connect checks are deferred to post-release testing and are not represented as complete.
 - **Android-native capabilities — in the Android app/beta APK.** Background GPS recording, closed-app rest alerts, read-only Health Connect (steps, sleep, resting heart rate and HRV), native notifications, share sheet, document/folder backup access and scheduled encrypted WebDAV backup.
 - **Optional Garmin integration — experimental, Android beta APK.** The Garmin Connect Personal API bridge is compiled into the public beta APK as an opt-in integration: each user supplies their own Garmin Personal API key, stored in Android Keystore and never included in backups, exports or logs. It is not in the web app, there is no Garmin watch app, and OpenHybrid is not affiliated with, endorsed by or sponsored by Garmin. Garmin's Personal API is intended for personal, non-commercial use; review Garmin's terms before configuring it. No Garmin endorsement or completed legal review is implied.
 - **Not available:** Play Store release, public AAB download, iOS app, watch app, runtime AI coaching, accounts, cloud sync, exercise videos or photo animations.
@@ -94,7 +94,7 @@ OpenHybrid is free software licensed under **AGPL-3.0-only**. The installable we
 
 - **Application source, issues and full documentation:** [openhybrid-app/OpenHybrid](https://github.com/openhybrid-app/OpenHybrid)
 - **Getting started and feature details:** [README](https://github.com/openhybrid-app/OpenHybrid#readme)
-- **Android 0.34.0 Public Beta release notes, download and checksums:** [GitHub Releases — v0.34.0](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.34.0)
+- **Android 0.35.0 Settings 4.0 Public Beta release notes, download and checksums:** [GitHub Releases — v0.35.0](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0)
 - **Product direction, architecture, design system and roadmap:** [PRODUCT.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/PRODUCT.md) · [ARCHITECTURE.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/ARCHITECTURE.md) · [DESIGN_SYSTEM.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/DESIGN_SYSTEM.md) · [ROADMAP.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/ROADMAP.md)
 - **Contributing and conduct:** [Contributing guide](https://github.com/openhybrid-app/OpenHybrid/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/openhybrid-app/OpenHybrid/blob/main/CODE_OF_CONDUCT.md)
 - **Issues and feature requests:** [Open an issue](https://github.com/openhybrid-app/OpenHybrid/issues/new/choose) (GitHub Discussions are not currently enabled)

@@ -19,16 +19,18 @@
 </p>
 
 <p align="center">
-  <a href="https://openhybrid.app/"><strong>Open the web app →</strong></a>
+  <a href="https://openhybrid.app/demo"><strong>Try Demo →</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0"><strong>Download Android beta →</strong></a>
+  <a href="https://openhybrid.app/"><strong>Open Web App →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.36.1"><strong>Download Android Beta →</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/openhybrid-app/OpenHybrid"><strong>Explore the repository</strong></a>
   &nbsp;·&nbsp;
   <a href="#documentation-and-community"><strong>Docs &amp; community</strong></a>
 </p>
 
-> **Available now:** the installable offline web app at [openhybrid.app](https://openhybrid.app/) and the signed Android 8.0+ **0.35.0 Settings 4.0 Public Beta** APK on [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0). There is no Play Store listing; physical-device and live integration acceptance continues post-release. See the [release notes](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0) for installation, upgrade, backup advice and known beta limitations.
+> **Available now:** the installable offline web app at [openhybrid.app](https://openhybrid.app/), a new **interactive public demo at [openhybrid.app/demo](https://openhybrid.app/demo)**, and the signed Android 8.0+ **0.36.1 Reliability &amp; Interactive Demo** public beta APK on [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.36.1). There is no Play Store listing; post-release physical-device and live integration acceptance remains open. The web demo is browser-only with synthetic data: native background GPS, closed-app rest alerts and Health Connect remain Android-app features. See the [release notes](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.36.1) for installation, upgrade, backup advice and known beta limitations.
 
 ---
 
@@ -39,25 +41,27 @@ OpenHybrid brings serious strength logging, running and endurance work, and the 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://openhybrid.app/"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/home-light.png" width="100%" alt="OpenHybrid Home in Light theme showing today's planned Strength B workout, recovery readiness and the week ahead"></a>
-      <br><sub><strong>Today first.</strong> One next action, the week ahead and your recovery context.</sub>
+      <a href="https://openhybrid.app/demo"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/demo-home-light.png" width="100%" alt="OpenHybrid interactive demo Home in Light theme showing today's planned Easy Run and Core workout, recovery readiness and the week ahead"></a>
+      <br><sub><strong>Explore the interactive web demo.</strong> A fictional athlete with a realistic 16-week training history — no account and nothing touches your real data. <a href="https://openhybrid.app/demo">Open /demo →</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://openhybrid.app/"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/workout-dark.png" width="100%" alt="Active strength workout in Studio dark showing a suggested next set of 150 kg by 6 and set-by-set logging"></a>
-      <br><sub><strong>Log without friction.</strong> Suggested loads, previous results and fast set entry.</sub>
+      <a href="https://openhybrid.app/demo"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/demo-cockpit-dark.png" width="100%" alt="Interactive demo active strength workout in Studio dark showing the sticky session band, exercise rail and set-by-set logging for Plank"></a>
+      <br><sub><strong>Log a workout in the browser.</strong> Start the sample session, enter sets and finish it in the isolated demo. Native background GPS and connected services remain Android-only or simulated.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://openhybrid.app/"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/run-live-dark.png" width="100%" alt="Native GPS run in progress on Android showing a live route map, distance, pace and finish controls"></a>
-      <br><sub><strong>Run from the app.</strong> Native GPS recording, live map, pace and splits on Android.</sub>
+      <a href="https://openhybrid.app/demo"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/demo-progress-light.png" width="100%" alt="Interactive demo Progress in Light theme showing 30-day volume momentum, a previous-period comparison and a personal record"></a>
+      <br><sub><strong>See the strongest analytics.</strong> Momentum, records, plans, history, routines and sample routes are derived from synthetic records by the real calculation engines.</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://openhybrid.app/"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/recovery-dark.png" width="100%" alt="Recovery screen in Studio dark showing readiness of 83 out of 100 against a 14-day personal trend"></a>
-      <br><sub><strong>Recover in context.</strong> Readiness measured against your own usual range.</sub>
+      <a href="https://openhybrid.app/demo"><img src="https://raw.githubusercontent.com/openhybrid-app/.github/main/assets/screenshots/demo-controls-dark.png" width="100%" alt="Demo mode controls sheet explaining the fictional synthetic athlete with Reset demo, Exit demo and Get started actions"></a>
+      <br><sub><strong>Clear demo controls.</strong> Reset the sample athlete, exit to your own profile or get started with OpenHybrid. Demo data stays in its own isolated tab namespace.</sub>
     </td>
   </tr>
 </table>
+
+<sub>Real captures of the public <code>/demo</code> experience (23 December 2026) with one coherent, entirely fictional synthetic athlete, generated training history, routes and progress images. The web demo is intentionally isolated and simulated; Android native capabilities are described below. No personal health or training data is used.</sub>
 
 <sub>Real captures of the current app with one coherent, entirely fictional athlete, synthetic training data and a synthetic GPS route. No personal health or training data is used.</sub>
 
@@ -84,9 +88,9 @@ OpenHybrid is free software licensed under **AGPL-3.0-only**. The installable we
 
 ### Platform availability
 
-- **Web app / PWA — available now.** Installable offline at [openhybrid.app](https://openhybrid.app/). The first visit needs a connection; after that it works offline and updates on the next online launch. Manual runs, walks and local FIT import work on web; native background GPS recording is Android-only.
-- **Android 8.0+ app — public beta pre-release.** Download the signed Garmin-enabled `0.35.0` Settings 4.0 APK (`versionCode 1651`) from [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0), with checksums and release notes. This is a pre-release beta, not a Play Store listing; source remains in `android/`. Physical Pixel 8 Pro acceptance and live Garmin/Health Connect checks are deferred to post-release testing and are not represented as complete.
-- **Android-native capabilities — in the Android app/beta APK.** Background GPS recording, closed-app rest alerts, read-only Health Connect (steps, sleep, resting heart rate and HRV), native notifications, share sheet, document/folder backup access and scheduled encrypted WebDAV backup.
+- **Web app / PWA — available now.** Installable offline at [openhybrid.app](https://openhybrid.app/). The first visit needs a connection; after that it works offline and updates on the next online launch. The **interactive public demo** at [openhybrid.app/demo](https://openhybrid.app/demo) shows a fictional athlete in an isolated per-tab demo namespace; it is the same web app with native integrations, backups, GPS and connected services disabled or simulated. Manual runs, walks and local FIT import work on web; native background GPS recording is Android-only.
+- **Android 8.0+ app — public beta pre-release.** Download the signed Garmin-enabled `0.36.1` Reliability & Interactive Demo APK (`versionCode 1653`) and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.36.1). This is a pre-release beta, not a Play Store listing; the AAB is retained privately and source remains in `android/`. Physical Pixel 8 Pro acceptance and live Garmin/Health Connect checks are deferred to post-release testing and are not represented as complete.
+- **Android-native capabilities — in the Android app/beta APK only.** Background GPS recording, closed-app rest alerts, read-only Health Connect (steps, sleep, resting heart rate and HRV), native notifications, share sheet, document/folder backup access and scheduled encrypted WebDAV backup. These are not available in the public web demo.
 - **Optional Garmin integration — experimental, Android beta APK.** The Garmin Connect Personal API bridge is compiled into the public beta APK as an opt-in integration: each user supplies their own Garmin Personal API key, stored in Android Keystore and never included in backups, exports or logs. It is not in the web app, there is no Garmin watch app, and OpenHybrid is not affiliated with, endorsed by or sponsored by Garmin. Garmin's Personal API is intended for personal, non-commercial use; review Garmin's terms before configuring it. No Garmin endorsement or completed legal review is implied.
 - **Not available:** Play Store release, public AAB download, iOS app, watch app, runtime AI coaching, accounts, cloud sync, exercise videos or photo animations.
 
@@ -94,7 +98,8 @@ OpenHybrid is free software licensed under **AGPL-3.0-only**. The installable we
 
 - **Application source, issues and full documentation:** [openhybrid-app/OpenHybrid](https://github.com/openhybrid-app/OpenHybrid)
 - **Getting started and feature details:** [README](https://github.com/openhybrid-app/OpenHybrid#readme)
-- **Android 0.35.0 Settings 4.0 Public Beta release notes, download and checksums:** [GitHub Releases — v0.35.0](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.35.0)
+- **Android 0.36.1 Reliability & Interactive Demo release notes, download and checksums:** [GitHub Releases — v0.36.1](https://github.com/openhybrid-app/OpenHybrid/releases/tag/v0.36.1)
+- **Interactive public demo:** [openhybrid.app/demo](https://openhybrid.app/demo) — isolated fictional athlete with sample training history and no account.
 - **Product direction, architecture, design system and roadmap:** [PRODUCT.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/PRODUCT.md) · [ARCHITECTURE.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/ARCHITECTURE.md) · [DESIGN_SYSTEM.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/DESIGN_SYSTEM.md) · [ROADMAP.md](https://github.com/openhybrid-app/OpenHybrid/blob/main/ROADMAP.md)
 - **Contributing and conduct:** [Contributing guide](https://github.com/openhybrid-app/OpenHybrid/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/openhybrid-app/OpenHybrid/blob/main/CODE_OF_CONDUCT.md)
 - **Issues and feature requests:** [Open an issue](https://github.com/openhybrid-app/OpenHybrid/issues/new/choose) (GitHub Discussions are not currently enabled)
@@ -118,7 +123,7 @@ OpenHybrid is free, open source and independently developed. Support is complete
 Every contribution is appreciated. All features remain available to everyone; there are no supporter-only tiers, pop-ups, reminders or home-screen prompts, and the app embeds no payment widget, script or tracking pixel. Links open externally only when you choose them.
 
 <p align="center">
-  <a href="https://openhybrid.app/"><strong>Open the web app →</strong></a>
+  <a href="https://openhybrid.app/"><strong>Open Web App →</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/openhybrid-app/OpenHybrid"><strong>Explore the repository</strong></a>
 </p>
